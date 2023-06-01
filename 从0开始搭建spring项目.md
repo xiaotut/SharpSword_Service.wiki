@@ -2,5 +2,7 @@
 
 https://github.com/xiaotut/SharpSword_Web/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%8E0%E6%90%AD%E5%BB%BA%E7%9A%84%E8%BF%87%E7%A8%8B
 
-一、安装idea。
+# 一、安装idea。
+
+1、前往官网下载免费版idea：https://www.jetbrains.com.cn/idea/  安装时一直next。
 
