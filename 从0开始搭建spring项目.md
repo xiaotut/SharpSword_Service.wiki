@@ -6,5 +6,6 @@ https://github.com/xiaotut/SharpSword_Web/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%8E0%E6%9
 
 1、前往官网下载免费版idea：https://www.jetbrains.com.cn/idea/  安装时一直next。
 
-2、下载Jdk。官网：https://www.oracle.com/java/technologies/downloads/#jdk20-windows。现在好安装后，默认就会设置系统变量，然后打开cmd输入java -version出现版本号说明成功。
+2、下载Jdk。官网：https://www.oracle.com/java/technologies/downloads/#jdk20-windows。
+现在好安装后，默认就会设置系统变量，然后打开cmd输入java -version出现版本号说明成功。
 
