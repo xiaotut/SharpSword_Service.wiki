@@ -10,3 +10,11 @@ https://github.com/xiaotut/SharpSword_Web/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%8E0%E6%9
 现在好安装后，默认就会设置系统变量，然后打开cmd输入java -version出现版本号说明成功。
 
 3、在Idea上配置jdk：https://www.quanxiaoha.com/idea/idea-set-jdk.html
+
+# 二、下载并配置maven。
+
+1、前往maven官网：https://maven.apache.org/download.cgi
+
+![image](https://github.com/xiaotut/SharpSword_Service/assets/95958320/d1614fa9-fe52-4455-b327-f01db4d25960)
+下载好后直接解压缩
+
