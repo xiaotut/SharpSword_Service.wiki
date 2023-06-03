@@ -18,3 +18,6 @@ https://github.com/xiaotut/SharpSword_Web/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%8E0%E6%9
 ![image](https://github.com/xiaotut/SharpSword_Service/assets/95958320/d1614fa9-fe52-4455-b327-f01db4d25960)
 下载好后直接解压缩
 
+2、配置MAVEN：https://blog.csdn.net/hyt_struggle/article/details/125792826
+
+
