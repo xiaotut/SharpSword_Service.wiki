@@ -37,7 +37,7 @@ https://blog.csdn.net/qq_51447496/article/details/128057628
 2、文件创建好后，就会生成一个pom.xml文件。然后在文件中加入spring-boot父项目和web开发依赖：
 
 ![image](https://github.com/xiaotut/SharpSword_Service/assets/95958320/b3b94bd6-2eb2-4ef2-980d-c15e6f2ae40b)
-`    <!--所有的spring-boot项目，都要继承下面这个项目-->
+`   
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
@@ -51,7 +51,8 @@ https://blog.csdn.net/qq_51447496/article/details/128057628
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
-    </dependencies>`
+    </dependencies>
+`
 
 写完后点击小M标志，刷新一下。
 
