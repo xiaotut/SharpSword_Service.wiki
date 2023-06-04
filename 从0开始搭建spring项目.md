@@ -24,4 +24,15 @@ https://blog.csdn.net/hyt_struggle/article/details/125792826
 
 https://blog.csdn.net/qq_51447496/article/details/128057628
 
+# 三、创建Maven项目。
+
+1、新建一个文件夹，然后右键->new->Model
+
+![image](https://github.com/xiaotut/SharpSword_Service/assets/95958320/b7222f2d-8e59-408f-bff9-91ed645fd837)
+
+然后填写一些设置，我的设置如下：
+
+![image](https://github.com/xiaotut/SharpSword_Service/assets/95958320/7d2a48dc-86cf-4e36-a4d0-b08bc4ac4b4e)
+
+
 
