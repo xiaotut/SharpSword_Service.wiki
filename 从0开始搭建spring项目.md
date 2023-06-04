@@ -24,7 +24,7 @@ https://blog.csdn.net/hyt_struggle/article/details/125792826
 
 https://blog.csdn.net/qq_51447496/article/details/128057628
 
-# 三、创建Maven项目。
+# 三、创建Spring项目（通过Maven创建）。
 
 1、新建一个文件夹，然后右键->new->Model
 
@@ -34,7 +34,13 @@ https://blog.csdn.net/qq_51447496/article/details/128057628
 
 ![image](https://github.com/xiaotut/SharpSword_Service/assets/95958320/083eab0a-7468-42ef-8a22-315fbaa5735e)
 
-2、文件创建好后，就会生成一个pom.xml文件。然后在文件中加入spring依赖：
+2、文件创建好后，就会生成一个pom.xml文件。然后在文件中加入spring-boot父项目和web开发依赖：
+
+![image](https://github.com/xiaotut/SharpSword_Service/assets/95958320/078af9f5-0400-4cfa-a71d-754d0c8306a6)
+
+写完后点击小M标志，刷新一下。
+
+
 
 
 
