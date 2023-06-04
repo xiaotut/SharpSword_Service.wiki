@@ -58,6 +58,9 @@ https://blog.csdn.net/qq_51447496/article/details/128057628
 
 写完后点击小M标志，刷新一下。
 
+3、创建启动类
+
+![image](https://github.com/xiaotut/SharpSword_Service/assets/95958320/310d3347-1064-4c99-abc6-39375a3775b7)
 
 
 
